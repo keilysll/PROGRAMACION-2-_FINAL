@@ -1,0 +1,30 @@
+{
+  "nombre": "ana",
+  "tipo": "contado",
+  "saldo": 135,
+  "envios": [
+    {
+      "id": 1,
+      "ruta": "LPZ-ORU",
+      "tipo": "paquete",
+      "gramos": 25500,
+      "costo": 104,
+      "cancelado": false
+    },
+    {
+      "id": 2,
+      "ruta": "LPZ-SCZ",
+      "tipo": "documento",
+      "costo": 10,
+      "cancelado": false
+    },
+    {
+      "id": 3,
+      "ruta": "LPZ-CBBA",
+      "tipo": "paquete",
+      "gramos": 2100,
+      "costo": 51,
+      "cancelado": false
+    }
+  ]
+}
