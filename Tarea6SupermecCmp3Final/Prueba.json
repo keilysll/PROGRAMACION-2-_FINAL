@@ -1,0 +1,77 @@
+{
+  "nombre": "ic",
+  "dirreccion": "america",
+  "cajas": [
+    {
+      "numero": 1,
+      "cajero": {
+        "nombre": "juan",
+        "ci": 123
+      },
+      "ventas": [
+        {
+          "nit": "12345",
+          "items": [
+            {
+              "tipo": "liquido",
+              "nombre": "yogurt",
+              "precio": 10,
+              "mililitros": 1000
+            },
+            {
+              "tipo": "solido",
+              "nombre": "queso",
+              "precio": 5,
+              "peso": 250
+            }
+          ],
+          "monto total": 15,
+          "codigo de recibo": "asdf9876"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "cajero": {
+        "nombre": "jose",
+        "ci": 234
+      },
+      "ventas": [
+        {
+          "nit": "12346",
+          "items": [
+            {
+              "tipo": "liquido",
+              "nombre": "leche",
+              "precio": 5,
+              "mililitros": 1000
+            },
+            {
+              "tipo": "solido",
+              "nombre": "chocolate",
+              "precio": 7,
+              "peso": 50
+            }
+          ],
+          "monto total": 12,
+          "monto en efectivo": 200,
+          "cambio": 188
+        }
+      ]
+    }
+  ],
+  "cajeros": [
+    {
+      "nombre": "juan",
+      "ci": 123
+    },
+    {
+      "nombre": "jose",
+      "ci": 234
+    },
+    {
+      "nombre": "pedro",
+      "ci": 345
+    }
+  ]
+}
