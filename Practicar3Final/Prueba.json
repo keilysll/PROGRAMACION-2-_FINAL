@@ -1,0 +1,45 @@
+{
+  "nombre": "TecnoFix",
+  "equipos": [
+    {
+      "codigo": "E1",
+      "modelo": "ThinkPad",
+      "tipo": "laptop",
+      "disponible": false
+    },
+    {
+      "codigo": "E2",
+      "modelo": "RackPro",
+      "tipo": "servidor",
+      "disponible": false
+    },
+    {
+      "codigo": "E3",
+      "modelo": "MacBook",
+      "tipo": "laptop",
+      "disponible": true
+    }
+  ],
+  "clientes": [
+    {
+      "nombre": "ana",
+      "tipo": "particular",
+      "ordenes": [
+        {
+          "codigo": "E1",
+          "horas": 5
+        }
+      ]
+    },
+    {
+      "nombre": "luis",
+      "tipo": "empresa",
+      "ordenes": [
+        {
+          "codigo": "E2",
+          "horas": 2
+        }
+      ]
+    }
+  ]
+}
