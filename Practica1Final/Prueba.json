@@ -1,0 +1,21 @@
+{
+  "codigo": "PRJ-1",
+  "titulo": "Backend API",
+  "tareas": [
+    {
+      "id": 1,
+      "titulo": "Diseno BD",
+      "tipo": "simple",
+      "horas": 6,
+      "completada": false
+    },
+    {
+      "id": 2,
+      "titulo": "Auth JWT",
+      "tipo": "urgente",
+      "horas": 8,
+      "prioridad": 1,
+      "completada": false
+    }
+  ]
+}
