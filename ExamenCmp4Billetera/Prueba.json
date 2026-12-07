@@ -1,0 +1,81 @@
+{
+  "numero": 70011,
+  "titular": "ana",
+  "tipo": "basica",
+  "saldo": 30,
+  "movimientos": [
+    {
+      "id": 1,
+      "fecha": 20261101,
+      "tipo": "recarga",
+      "monto": 500
+    },
+    {
+      "id": 2,
+      "fecha": 20261101,
+      "tipo": "pagoqr",
+      "monto": 120,
+      "comercio": "cafe",
+      "cashback": 0,
+      "revertido": false
+    },
+    {
+      "id": 3,
+      "fecha": 20261101,
+      "tipo": "pagoqr",
+      "monto": 150,
+      "comercio": "farmacia",
+      "cashback": 0,
+      "revertido": false
+    },
+    {
+      "id": 4,
+      "fecha": 20261102,
+      "tipo": "pagoqr",
+      "monto": 200,
+      "comercio": "super",
+      "cashback": 0,
+      "revertido": false
+    }
+  ]
+} {
+  "numero": 70022,
+  "titular": "luis",
+  "tipo": "premium",
+  "saldo": 35,
+  "movimientos": [
+    {
+      "id": 1,
+      "fecha": 20261101,
+      "tipo": "recarga",
+      "monto": 300
+    },
+    {
+      "id": 2,
+      "fecha": 20261101,
+      "tipo": "pagoqr",
+      "monto": 120,
+      "comercio": "cafe",
+      "cashback": 2,
+      "revertido": false
+    },
+    {
+      "id": 3,
+      "fecha": 20261101,
+      "tipo": "pagoqr",
+      "monto": 49,
+      "comercio": "kiosko",
+      "cashback": 0,
+      "revertido": false
+    },
+    {
+      "id": 4,
+      "fecha": 20261101,
+      "tipo": "pagoqr",
+      "monto": 100,
+      "comercio": "libreria",
+      "cashback": 2,
+      "revertido": false
+    }
+  ]
+}
