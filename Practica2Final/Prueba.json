@@ -1,0 +1,26 @@
+{
+  "codigo": "H-202",
+  "piso": 2,
+  "capacidad": 3,
+  "estado": "disponible",
+  "reservas": [
+    {
+      "id": 10,
+      "fecha": 20261202,
+      "noches": 2,
+      "tipo": "estandar",
+      "total": 240,
+      "cancelada": true,
+      "penalidad": 48
+    },
+    {
+      "id": 12,
+      "fecha": 20261203,
+      "noches": 4,
+      "tipo": "apartamento",
+      "total": 680,
+      "limpiezaFija": 80,
+      "cancelada": false
+    }
+  ]
+}
