@@ -1,0 +1,53 @@
+{
+  "nombre": "maria",
+  "saldo": 10,
+  "paquetes": [
+    {
+      "tipo": "sms",
+      "saldo sms": 2
+    },
+    {
+      "tipo": "megas",
+      "saldo megas": 0
+    }
+  ],
+  "detalle": [
+    {
+      "id": 1,
+      "fecha": 20220201,
+      "destinatario": "pedro",
+      "tipo": "sms"
+    },
+    {
+      "id": 2,
+      "fecha": 20220201,
+      "destinatario": "luis",
+      "tipo": "sms"
+    },
+    {
+      "id": 3,
+      "fecha": 20220201,
+      "tipo": "descarga"
+    },
+    {
+      "id": 4,
+      "fecha": 20220201,
+      "tipo": "descarga"
+    },
+    {
+      "id": 5,
+      "fecha": 20220201,
+      "tipo": "descarga"
+    },
+    {
+      "id": 6,
+      "fecha": 20220201,
+      "tipo": "descarga"
+    },
+    {
+      "id": 7,
+      "fecha": 20220201,
+      "tipo": "descarga"
+    }
+  ]
+}
